@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+
+I’m currently learning
+
+
 <!--
 **J4m3s2/J4m3s2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
